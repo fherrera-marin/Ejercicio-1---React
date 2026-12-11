@@ -1,0 +1,82 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the header of the site/application.
+// -----------------------------------------------------------------------------
+@use '../abstracts' as a;
+
+header {
+  position: relative;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+  
+    
+  }
+
+   span{
+    position: relative;
+    display: block;
+    padding-left: 11rem;
+    font-family:'Inter';
+    letter-spacing:.18em;
+    text-transform: uppercase;
+    color: a.$morado;
+    margin-bottom: 1.5rem;
+
+    &::before{
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 10rem;
+      height: 1px;
+      transform: translateY(-50%);
+      background-color: a.$morado;
+    }
+  }
+
+  h1{
+    color: a.$blanco;
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+  h2{
+    color: a.$blanco-oscuro;
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+  p{
+    margin-top: 1.5rem;
+    max-width: 80%;
+    white-space: pre-line; // respeta los \n de los enunciados
+    margin-bottom: 1.2rem;
+  }
+ 
+  
+
+}
+
+.divisor {
+  height: 0.7px;
+  background-color: white;
+  clip-path: ellipse(50% 50% at 50% 50%);
+
+}
+
+.container{
+  position:relative;
+  img{
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    max-width: 10rem;
+  }
+}
+
+

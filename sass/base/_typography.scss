@@ -1,0 +1,26 @@
+@use '../abstracts' as a;
+
+/**
+ * Basic typography style for copy text
+ */
+html * {
+    font-family:a.$fuente-principal;
+}
+
+h1, h2, h3, h4, h5{
+  font-family: a.$fuente-principal;
+}
+h1{
+  font-size: 5rem;
+  font-weight: 400;
+}
+
+h2{
+    font-size: 5rem;
+    font-weight: 400;
+}
+
+p{
+    font-weight: 200;
+    font-size: 2rem;
+}

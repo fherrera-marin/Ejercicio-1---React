@@ -1,0 +1,57 @@
+@use '../abstracts' as a;
+
+// -----------------------------------------------------------------------------
+// This file contains very basic styles.
+// -----------------------------------------------------------------------------
+
+/**
+ * Set up a decent box model on the root element
+ */
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;   // 1rem = 10px
+}
+
+/**
+ * Make all elements from the DOM inherit from the parent box-sizing
+ * Since `*` has a specificity of 0, it does not override the `html` value
+ * making all elements inheriting from the root box-sizing value
+ * See: https://css-tricks.com/inheriting-box-sizing-probably-slightly-better-best-practice/
+ */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/**
+ * Basic styles for links
+ */
+
+ body{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background:
+    radial-gradient(120% 70% at 6% -12%, #1f2138 0%, transparent 55%),
+    radial-gradient(120% 70% at 94% 112%, #1f2138 0%, transparent 55%),
+    a.$negro;
+
+  font-size: 1.2rem;  // 16px — tamaño de texto base real
+  color: a.$blanco;
+ }
+
+a {
+  color: a.$text-color;
+  text-decoration: none;
+}
+
+p{
+  color: a.$text-color;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}

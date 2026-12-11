@@ -1,0 +1,30 @@
+// -----------------------------------------------------------------------------
+// Styles specific to ejercicio_1.html
+// -----------------------------------------------------------------------------
+@use '../abstracts' as a;
+
+main[data-ejercicio="3"] {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem; 
+    padding:5rem;
+    ul{
+        margin-top: 0;
+    }
+    .liButton{
+        background-color: a.$white;
+        color: red;
+
+        &:hover{
+            background-color: red;
+            color:a.$white;
+        }
+    }
+
+}
+
+
+

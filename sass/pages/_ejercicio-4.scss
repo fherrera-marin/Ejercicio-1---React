@@ -1,0 +1,45 @@
+// -----------------------------------------------------------------------------
+// Styles specific to ejercicio_1.html
+// -----------------------------------------------------------------------------
+@use '../abstracts' as a;
+
+main[data-ejercicio="4"] {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+input{
+    font-size: 1.6rem;
+    padding: 1.2rem 1.8rem;
+    border-radius: 1rem;
+    border: 1px solid a.$blanco-oscuro;
+    background-color: a.$azul;
+    color: a.$blanco;
+    min-width: 28rem;
+
+    &::placeholder{
+        color: a.$text-color;
+    }
+
+    &:focus{
+        outline: none;
+        border-color: a.$morado;
+        box-shadow: 0 0 0 3px rgba(181, 171, 252, 0.25);
+    }
+}
+
+.alimentos{
+    display:grid;
+    max-width: 100%;
+
+}
+
+.noCoincide{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}

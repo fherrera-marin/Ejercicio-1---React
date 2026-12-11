@@ -1,0 +1,56 @@
+
+@use '../abstracts' as a;
+
+.lista{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: 40rem;
+    padding: 0;
+    list-style: none;
+
+    p{
+        text-align: center;
+        color: a.$text-color;
+    }
+
+    li{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        padding: 1.2rem 1.8rem;
+        border-radius: 1rem;
+        background-color: a.$azul;
+        color: a.$blanco;
+        font-size: 1.6rem;
+        border-left: 3px solid a.$morado;
+        animation: aparecer 0.25s ease;
+
+        button{
+            flex-shrink: 0;
+            padding: 0.6em 1.2em;
+            font-size: 1.2rem;
+            background-color: transparent;
+            color: a.$blanco-oscuro;
+            border-color: a.$blanco-oscuro;
+
+            &:hover{
+                background-color: rgba(181, 171, 252, 0.15);
+                color: a.$morado;
+            }
+        }
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

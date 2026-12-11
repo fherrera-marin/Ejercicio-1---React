@@ -1,0 +1,38 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the button component.
+// -----------------------------------------------------------------------------
+@use '../abstracts' as a;
+
+input,
+textarea{
+    font-size: 1.6rem;
+    padding: 1.2rem 1.8rem;
+    border-radius: 1rem;
+    border: 1px solid a.$blanco-oscuro;
+    background-color: a.$azul;
+    color: a.$blanco;
+    min-width: 28rem;
+
+    &::placeholder{
+        color: a.$text-color;
+    }
+
+    &:focus{
+        outline: none;
+        border-color: a.$morado;
+        box-shadow: 0 0 0 3px rgba(181, 171, 252, 0.25);
+    }
+}
+
+textarea{
+    font-family: a.$fuente-principal;
+    resize: vertical;
+}
+
+label{
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: a.$blanco;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}

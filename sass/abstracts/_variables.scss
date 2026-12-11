@@ -1,0 +1,81 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass variables.
+// -----------------------------------------------------------------------------
+
+
+
+
+
+/// Regular font family
+/// @type List
+$text-font-stack: 'Open Sans', 'Helvetica Neue Light', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif !default;
+
+/// Code (monospace) font family
+/// @type List
+$code-font-stack: 'Courier New', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Monaco', monospace !default;
+
+/// Primary (body) font family
+/// @type List
+$fuente-principal: 'Inter', sans-serif;
+
+/// Title (headings) font family
+/// @type List
+$title-font: 'Montserrat', sans-serif !default;
+
+
+
+
+/// Copy text color
+/// @type Color
+$text-color: #949494!default;
+
+/// Main brand color
+/// @type Color
+$brand-color: #3B82F6 !default;
+
+/// Black
+/// @type Color
+$black: #403C39 !default;
+
+/// White
+/// @type Color
+$white: #FAFAFA !default;
+
+// Colores
+$negro: #0F0C08;
+$blanco: #E9E9ED;
+$morado: #B5ABFC;
+$azul: #232532;
+$blanco-oscuro: #B2B6CA;
+
+
+
+
+/// Container's maximum width
+/// @type Length
+$max-width: 1180px !default;
+$max-width-container: 1200px;
+
+
+
+
+
+/// Breakpoints map
+/// @prop {String} keys - Keys are identifiers mapped to a given length
+/// @prop {Map} values - Values are actual breakpoints expressed in pixels
+$breakpoints: (
+  'small': 320px,
+  'medium': 768px,
+  'large': 1024px,
+) !default;
+
+
+
+
+
+
+/// Relative or absolute URL where all assets are served from
+/// @type String
+/// @example scss - When using a CDN
+///   $base-url: 'https://cdn.example.com/assets/';
+$base-url: '/assets/' !default;

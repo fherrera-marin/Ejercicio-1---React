@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+// 1. Vendors
+@use 'vendors/vendors';
+@use 'vendors/normalize';
+
+// 2. Base stuff
+@use 'base/reset';
+@use 'base/base';
+@use 'base/fonts';
+@use 'base/helpers';
+@use 'base/typography';
+
+// 3. Layout-related sections
+@use 'layout/footer';
+@use 'layout/header';
+@use 'layout/container';
+@use 'layout/main';
+
+// 4. Components
+@use 'components/button';
+@use 'components/lists';
+@use 'components/input';
+
+// 5. Pages
+@use 'pages/ejercicio-1';
+@use 'pages/ejercicio-2';
+@use 'pages/ejercicio-3';
+@use 'pages/ejercicio-4';
+@use 'pages/ejercicio-5';
+@use 'pages/ejercicio-6';
+@use 'pages/ejercicio-7';
+@use 'pages/ejercicio-8';
+@use 'pages/ejercicio-9';
+

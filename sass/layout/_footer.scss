@@ -1,0 +1,23 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the footer of the site/application.
+// -----------------------------------------------------------------------------
+@use '../abstracts/' as a;
+footer{
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .linea{
+        width: 85%;
+        height: 1px;
+        background:linear-gradient(90deg, a.$blanco-oscuro, a.$negro)
+    }
+    p{
+        flex-shrink: 0;
+        font-size: 1.3rem;
+        color: a.$blanco-oscuro;
+
+    }
+}

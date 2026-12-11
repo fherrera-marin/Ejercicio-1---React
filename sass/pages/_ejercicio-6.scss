@@ -1,0 +1,49 @@
+// -----------------------------------------------------------------------------
+// Styles specific to ejercicio_1.html
+// -----------------------------------------------------------------------------
+@use '../abstracts' as a;
+
+main[data-ejercicio="6"] {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.contador{
+    font-size: 10rem;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    column-gap: 2.5rem;
+
+    &__descripcion{
+
+        font-size: 4rem;
+    }
+}
+
+.botones{
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 5rem;
+
+    button{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        border-radius: 1rem;
+    }
+
+    svg{
+        width: 5rem;
+        height: 5rem;
+    }
+}
+
+
+

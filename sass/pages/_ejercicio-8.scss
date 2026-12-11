@@ -1,0 +1,21 @@
+// -----------------------------------------------------------------------------
+// Styles specific to ejercicio_1.html
+// -----------------------------------------------------------------------------
+@use '../abstracts' as a;
+
+main[data-ejercicio="8"] {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+
+    button{
+        margin-top: 2rem;
+    }
+
+}
+#resultado{
+    margin-top: 2rem;
+}
