@@ -1,0 +1,45 @@
+# Dependencias (se instalan con npm install)
+node_modules/
+
+# Archivos generados (se crean con npm run build)
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Variables de entorno y configuración local
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+logs/
+*.log
+
+# Cachés, cobertura y temporales
+.cache/
+.sass-cache/
+.eslintcache
+.npm/
+coverage/
+*.tmp
+*.bak
+*.tgz
+
+# Editores y herramientas
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier
